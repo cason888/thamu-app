@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /$
+Allow: /index.html$
+Allow: /lp/
+Allow: /icon
+Disallow: /
